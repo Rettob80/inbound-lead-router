@@ -8,7 +8,7 @@ from scoring import score_lead
 from hubspot import send_to_hubspot
 from notify import send_alert
 
-src/ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 
 
