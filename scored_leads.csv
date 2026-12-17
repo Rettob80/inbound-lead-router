@@ -1,0 +1,6 @@
+name,email,company,score,tier,reasons,hubspot
+Budi Santoso,budi@acme.co.id,Acme Indonesia,100,HOT,"business email, 50+ employees, target industry, target country, high-intent message",dry-run (no HUBSPOT_TOKEN)
+Sari Wijaya,sari@gmail.com,,10,COLD,target country,dry-run (no HUBSPOT_TOKEN)
+John Lee,john@fintechco.sg,FintechCo,100,HOT,"business email, 50+ employees, target industry, target country, high-intent message",dry-run (no HUBSPOT_TOKEN)
+Dewi Lestari,dewi@tokokecil.id,Toko Kecil,35,COLD,"business email, target country",dry-run (no HUBSPOT_TOKEN)
+Andi Pratama,andi@logistikpro.co.id,LogistikPro,100,HOT,"business email, 50+ employees, target industry, target country, high-intent message",dry-run (no HUBSPOT_TOKEN)

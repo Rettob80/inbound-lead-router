@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Budi Santoso",
+    "email": "budi@acme.co.id",
+    "company": "Acme Indonesia",
+    "employees": 120,
+    "industry": "SaaS",
+    "country": "Indonesia",
+    "message": "Kami butuh automation untuk tim sales"
+  },
+  {
+    "name": "Sari Wijaya",
+    "email": "sari@gmail.com",
+    "company": "",
+    "employees": 1,
+    "industry": "Other",
+    "country": "Indonesia",
+    "message": "Just curious"
+  },
+  {
+    "name": "John Lee",
+    "email": "john@fintechco.sg",
+    "company": "FintechCo",
+    "employees": 300,
+    "industry": "Fintech",
+    "country": "Singapore",
+    "message": "Need demo for our RevOps team"
+  },
+  {
+    "name": "Dewi Lestari",
+    "email": "dewi@tokokecil.id",
+    "company": "Toko Kecil",
+    "employees": 8,
+    "industry": "Retail",
+    "country": "Indonesia",
+    "message": "Harga berapa?"
+  },
+  {
+    "name": "Andi Pratama",
+    "email": "andi@logistikpro.co.id",
+    "company": "LogistikPro",
+    "employees": 60,
+    "industry": "Logistics",
+    "country": "Indonesia",
+    "message": "Want to integrate with HubSpot"
+  }
+]
